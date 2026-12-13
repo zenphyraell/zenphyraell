@@ -8,12 +8,10 @@ $\color{#b3abc7}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#9890ab}{\text{ʜᴇʟʟᴏ
 
 <div align="center">
 
-<img width="3024" height="648" alt="IMG_7822 (1)" src="https://github.com/user-attachments/assets/a3789729-56bd-4c2c-a8d7-a8af0d8cce2f" />
-
 
 $\color{a69dbd}{\text{᭝ ᨳଓ ՟}}$
 
-<img width="50" height="50" alt="IMG_7821" src="https://github.com/user-attachments/assets/d431fb83-fe9a-4396-b509-52dddb089d90" /> $\color{#aba99d}{\text{𝙖𝙧𝙩𝙞𝙨𝙩 , 𝙬𝙧𝙞𝙩𝙚𝙧 !}}$ $\color{#d1cfc2}{\text{𝗒𝗈𝗎 𝗐𝗂𝗅𝗅 𝗈𝖿𝗍𝖾𝗇 𝗌𝖾𝖾 𝗆𝖾 𝗂𝗇 𝖼𝗅𝖺𝗌s .}}$
+<img width="50" height="50" alt="IMG_7821" src="https://github.com/user-attachments/assets/d431fb83-fe9a-4396-b509-52dddb089d90" /> $\color{#9890ab}{\text{𝙖𝙧𝙩𝙞𝙨𝙩 , 𝙬𝙧𝙞𝙩𝙚𝙧 !}}$ $\color{#c0b6d6}{\text{𝗒𝗈𝗎 𝗐𝗂𝗅𝗅 𝗈𝖿𝗍𝖾𝗇 𝗌𝖾𝖾 𝗆𝖾 𝗂𝗇 𝖼𝗅𝖺𝗌s .}}$
 
 
 
