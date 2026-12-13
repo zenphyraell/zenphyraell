@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="1100" height="250" alt="bcb0a15dabf6ac68ddb204065508e391" src="https://github.com/user-attachments/assets/35ea69be-1bb2-4f50-b472-6a114d6dd639" />
+<img width="1100" height="250" alt="bcb0a15dabf6ac68ddb204065508e391" src="https://github.com/user-attachments/assets/b2f38689-09fe-4ee5-9268-710eab1ca91e" />
+
 
 
 $\color{#b3abc7}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#9890ab}{\text{ʜᴇʟʟᴏ !}}$ $\color{#a69dbd}{\text{ fᵉᵉˡ ᶠʳeᵉ tᵒ ᵇᵉᶜᵒᵐᵉ ᵐʸ}}$ $\color{#c0b6d6}{\text{ᵒᵒᵐf !}}$
