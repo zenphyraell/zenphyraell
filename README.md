@@ -1,10 +1,11 @@
 <div align="center">
 
-<img width="1100" height="100" alt="image" src="https://github.com/user-attachments/assets/0113a35c-8106-4e56-9a73-a461aad9effb" />
+<img width="1100" height="250" alt="bcb0a15dabf6ac68ddb204065508e391" src="https://github.com/user-attachments/assets/35ea69be-1bb2-4f50-b472-6a114d6dd639" />
 
-$\color{#cfcdc4}{\text{𑣲.}}$ $\color{#cfcdc4}{\text{ ₙₐᵣwₕₐₗₛ, ₙₐᵣwₕₐₗₛ  — ᨳଓ .}}$
 
-$\color{#b8b6ab}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#b8b6ab}{\text{ʜᴇʟʟᴏ !}}$ $\color{#d9d7ca}{\text{ fᵉᵉˡ ᶠʳeᵉ tᵒ ᵇᵉᶜᵒᵐᵉ ᵐʸ}}$ $\color{#aba99d}{\text{ᵒᵒᵐf !}}$
+$\color{#d3c4f5}{\text{𑣲.}}$ $\color{#cfcdc4}{\text{ ₙₐᵣwₕₐₗₛ, ₙₐᵣwₕₐₗₛ  — ᨳଓ .}}$
+
+$\color{#d3c4f5}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#ccbaf7}{\text{ʜᴇʟʟᴏ !}}$ $\color{#d3c4f5}{\text{ fᵉᵉˡ ᶠʳeᵉ tᵒ ᵇᵉᶜᵒᵐᵉ ᵐʸ}}$ $\color{#d3c4f5}{\text{ᵒᵒᵐf !}}$
 
 <div align="center">
 
