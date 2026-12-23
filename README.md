@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="1100" height="250" alt="bcb0a15dabf6ac68ddb204065508e391" src="https://github.com/user-attachments/assets/b2f38689-09fe-4ee5-9268-710eab1ca91e" />
+$\color{#9892a6}{\text{ᴼⁿᵉ ᵇᵃᵗʰᵉᵈ ⁱⁿ ˡⁱᵍʰᵗ, ᵗʰᵉ ᵒᵗʰᵉʳ ˢʰʳᵒᵘᵈᵉᵈ ⁱⁿ ᵈᵃʳᵏⁿᵉˢˢ.}}$
+
+<img width="1200" height="469" alt="903cdbcb48fa924678e2fe973aeca5cd" src="https://github.com/user-attachments/assets/55d9adc5-a551-46b4-9f58-b45f53ed18fd" />
 
 
 
@@ -8,8 +10,6 @@ $\color{#b3abc7}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#9890ab}{\text{ʜᴇʟʟᴏ
 
 <div align="center">
 
-
-$\color{#9892a6}{\text{᭝ ᨳଓ ՟}}$
 
 <img width="50" height="50" alt="IMG_7821" src="https://github.com/user-attachments/assets/d431fb83-fe9a-4396-b509-52dddb089d90" /> $\color{#9890ab}{\text{𝙖𝙧𝙩𝙞𝙨𝙩 , 𝙬𝙧𝙞𝙩𝙚𝙧 !}}$ $\color{#c0b6d6}{\text{𝗒𝗈𝗎 𝗐𝗂𝗅𝗅 𝗈𝖿𝗍𝖾𝗇 𝗌𝖾𝖾 𝗆𝖾 𝗂𝗇 𝖼𝗅𝖺𝗌s .}}$
 
