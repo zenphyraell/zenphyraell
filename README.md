@@ -2,7 +2,7 @@
 
 $\color{#9892a6}{\text{ᴼⁿᵉ ᵇᵃᵗʰᵉᵈ ⁱⁿ ˡⁱᵍʰᵗ, ᵗʰᵉ ᵒᵗʰᵉʳ ˢʰʳᵒᵘᵈᵉᵈ ⁱⁿ ᵈᵃʳᵏⁿᵉˢˢ.}}$
 
-<img width="1200" height="469" alt="903cdbcb48fa924678e2fe973aeca5cd" src="https://github.com/user-attachments/assets/55d9adc5-a551-46b4-9f58-b45f53ed18fd" />
+<img width="1200" height="469" alt="903cdbcb48fa924678e2fe973aeca5cd" src="https://github.com/user-attachments/assets/ce1fa012-282e-4bed-af2d-c9bdadead7d3" />
 
 
 
