@@ -10,6 +10,9 @@ $\color{#9892a6}{\text{ᴼⁿᵉ ᵇᵃᵗʰᵉᵈ ⁱⁿ ˡⁱᵍʰᵗ,}}$ $\co
 
 <img width="1200" height="469" alt="903cdbcb48fa924678e2fe973aeca5cd" src="https://github.com/user-attachments/assets/ce1fa012-282e-4bed-af2d-c9bdadead7d3" />
 
+<p align="center">
+  <img src=""Her name is Lola, she was a showgirl"" alt="Typing SVG" />
+</p>
 
 
 $\color{#b3abc7}{\text{ᶻ 𝗓 𐰁 .ᐟ}}$ $\color{#9890ab}{\text{ʜᴇʟʟᴏ !}}$ $\color{#a69dbd}{\text{ fᵉᵉˡ ᶠʳeᵉ tᵒ ᵇᵉᶜᵒᵐᵉ ᵐʸ}}$ $\color{#c0b6d6}{\text{ᵒᵒᵐf !}}$
