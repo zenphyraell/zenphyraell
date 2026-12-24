@@ -2,7 +2,8 @@
 
 $\color{#9892a6}{\text{ᴼⁿᵉ ᵇᵃᵗʰᵉᵈ ⁱⁿ ˡⁱᵍʰᵗ,}}$ $\color{#9f8fb8}{\text{ ᵗʰᵉ ᵒᵗʰᵉʳ ˢʰʳᵒᵘᵈᵉᵈ ⁱⁿ ᵈᵃʳᵏⁿᵉˢˢ.}}$
 
-<img width="203" height="16" alt="b07-flower-line" src="https://github.com/user-attachments/assets/640569f8-de8d-4564-948e-550258b22fc6" />
+<img width="203" height="16" alt="b07-flower-line-ezgif com-effects" src="https://github.com/user-attachments/assets/ba899d61-3241-4c1f-b173-ab258ad8b86e" /> <img width="203" height="16" alt="b07-flower-line-ezgif com-effects" src="https://github.com/user-attachments/assets/564dd830-efa5-42d9-ba5a-29997b439adc" />
+
 
 
 <img width="1200" height="469" alt="903cdbcb48fa924678e2fe973aeca5cd" src="https://github.com/user-attachments/assets/ce1fa012-282e-4bed-af2d-c9bdadead7d3" />
